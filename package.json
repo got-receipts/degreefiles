@@ -1,0 +1,26 @@
+{
+  "name": "cscie118-final",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "build": "npm --prefix client run build",
+    "start": "node server.js",
+    "test:contract": "node scripts/check-registry.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jayalbo/cscie118-final.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jayalbo/cscie118-final/issues"
+  },
+  "homepage": "https://github.com/jayalbo/cscie118-final#readme",
+  "dependencies": {
+    "@truffle/hdwallet-provider": "^1.2.6",
+    "dotenv": "^8.2.0"
+  }
+}

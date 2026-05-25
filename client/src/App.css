@@ -1,0 +1,557 @@
+.app-navbar {
+  background: #10273f;
+  border-bottom: 3px solid #be9651;
+  padding: 0.8rem max(calc((100vw - 1200px) / 2), 1rem);
+}
+
+.app-navbar .navbar-brand {
+  align-items: center;
+  display: flex;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-right: 2.5rem;
+}
+
+.brand-mark {
+  align-items: center;
+  background: #be9651;
+  border-radius: 50%;
+  color: #10273f;
+  display: inline-flex;
+  height: 2.35rem;
+  justify-content: center;
+  margin-right: 0.65rem;
+  width: 2.35rem;
+}
+
+.app-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-weight: 500;
+  margin-right: 0.7rem;
+}
+
+.app-navbar .nav-link:hover {
+  color: white !important;
+}
+
+.network-pill {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2rem;
+  color: #f5ebd6;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  margin-right: 0.8rem;
+  max-width: 11rem;
+  overflow: hidden;
+  padding: 0.38rem 0.75rem;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.wallet-button {
+  border-color: rgba(255, 255, 255, 0.45);
+  border-radius: 2rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.app-content {
+  max-width: 1200px;
+  padding-bottom: 3.5rem;
+  padding-top: 2.7rem;
+}
+
+.workspace-page {
+  animation: lift-in 320ms ease;
+}
+
+.compact-page {
+  margin: 0 auto;
+  max-width: 860px;
+}
+
+.page-intro {
+  margin-bottom: 2rem;
+  max-width: 710px;
+}
+
+.page-intro h1 {
+  color: #10273f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.12;
+  margin-bottom: 0.8rem;
+}
+
+.page-intro p:not(.overline) {
+  color: #566474;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.overline {
+  color: #9c7436;
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 0.19em;
+  margin-bottom: 0.65rem;
+  text-transform: uppercase;
+}
+
+.registry-alert {
+  border: 0;
+  border-left: 4px solid currentColor;
+  border-radius: 0.55rem;
+  margin-bottom: 1.75rem;
+}
+
+.credential-form,
+.lookup-form,
+.registry-panel {
+  background: white;
+  border: 1px solid #e8e2d7;
+  border-radius: 0.75rem;
+  box-shadow: 0 9px 28px rgba(26, 38, 52, 0.06);
+  padding: 1.5rem;
+}
+
+.credential-form h2,
+.registry-panel h2 {
+  color: #10273f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 1.3rem;
+}
+
+.institution-lockup {
+  background: #f6f0e2;
+  border-left: 3px solid #be9651;
+  color: #10273f;
+  margin-bottom: 1.15rem;
+  padding: 0.75rem 0.9rem;
+}
+
+.institution-lockup span {
+  color: #726344;
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.28rem;
+  text-transform: uppercase;
+}
+
+.institution-lockup strong {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.institution-lockup small {
+  color: #4d5b6b;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.credential-form label,
+.lookup-form label {
+  color: #293d52;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.credential-form .form-control,
+.lookup-form .form-control,
+.credential-form .custom-file-label {
+  border-color: #d8d3c8;
+  border-radius: 0.35rem;
+}
+
+.credential-form .form-control:focus,
+.lookup-form .form-control:focus {
+  border-color: #be9651;
+  box-shadow: 0 0 0 0.18rem rgba(190, 150, 81, 0.18);
+}
+
+.input-action {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.input-action button {
+  border-color: #d8d3c8;
+}
+
+.expiration-group {
+  background: #faf7f1;
+  border-radius: 0.4rem;
+  padding: 0.85rem 0.9rem;
+}
+
+.issuer-note {
+  background: #eef3f6;
+  border-radius: 0.4rem;
+  color: #506072;
+  font-size: 0.8rem;
+  margin-top: 1.35rem;
+  overflow-wrap: anywhere;
+  padding: 0.65rem 0.75rem;
+}
+
+.fingerprint {
+  color: #566474;
+  font-size: 0.78rem;
+  margin: 1rem 0;
+}
+
+.fingerprint span {
+  color: #10273f;
+  display: block;
+  font-family: Consolas, "Courier New", monospace;
+  overflow-wrap: anywhere;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.65rem;
+  margin-top: 1.35rem;
+}
+
+.form-actions .btn {
+  flex: 1;
+}
+
+.btn-primary {
+  background: #143453;
+  border-color: #143453;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: #0c253d;
+  border-color: #0c253d;
+}
+
+.preview-column {
+  display: flex;
+}
+
+.diploma-document {
+  align-self: flex-start;
+  background: #fdf9ed;
+  border: 1px solid #e1d2ad;
+  box-shadow: 0 15px 38px rgba(20, 35, 52, 0.13);
+  color: #132c46;
+  margin-bottom: 1.4rem;
+  padding: 0.7rem;
+  width: 100%;
+}
+
+.diploma-document__inner {
+  border: 3px solid #16334f;
+  box-shadow: inset 0 0 0 1px #c29a50;
+  min-height: 505px;
+  padding: clamp(1.4rem, 3.5vw, 2.7rem);
+  position: relative;
+  text-align: center;
+}
+
+.diploma-document__copy-mark {
+  color: #926a31;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.26em;
+  margin: 0 auto 1.05rem;
+  text-transform: uppercase;
+}
+
+.suny-diploma .suny-title,
+.suny-diploma .suny-campus,
+.suny-diploma .suny-recipient,
+.suny-diploma .suny-degree {
+  color: #10273f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+
+.suny-diploma .suny-title {
+  font-family: "Old English Text MT", "Goudy Text MT", Georgia, serif;
+  font-size: clamp(1.7rem, 3.5vw, 2.65rem);
+  letter-spacing: 0.015em;
+  margin: 0 0 0.18rem;
+}
+
+.suny-diploma .suny-campus {
+  border: 0;
+  font-family: "Old English Text MT", "Goudy Text MT", Georgia, serif;
+  font-size: clamp(1.2rem, 2.4vw, 1.7rem);
+  margin: 0 0 0.85rem;
+  padding: 0;
+}
+
+.suny-conferral {
+  color: #334251;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(0.7rem, 1.2vw, 0.83rem);
+  line-height: 1.65;
+  margin: 0 auto 0.7rem;
+  max-width: 89%;
+}
+
+.suny-diploma .suny-recipient {
+  border-bottom: 1px solid #c29a50;
+  font-size: clamp(1.55rem, 3vw, 2.25rem);
+  margin: 0.35rem auto 0.55rem;
+  max-width: 78%;
+  padding-bottom: 0.28rem;
+}
+
+.suny-degree-label,
+.suny-declaration,
+.suny-details {
+  color: #384758;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 0.78rem;
+  margin-bottom: 0.18rem;
+}
+
+.suny-diploma .suny-degree {
+  font-size: clamp(1.15rem, 2.1vw, 1.48rem);
+  margin: 0.2rem auto 0.3rem;
+}
+
+.suny-details {
+  margin: 0.45rem auto 0.7rem;
+  max-width: 92%;
+  min-height: 1.3rem;
+}
+
+.suny-signature-row {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  gap: clamp(1.3rem, 5vw, 3rem);
+  margin: 0.55rem 0 0.65rem;
+}
+
+.suny-signature-row > div:not(.diploma-document__seal) {
+  color: #3f4d5d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.65rem;
+  width: 29%;
+}
+
+.signature-line {
+  border-top: 1px solid #43505c;
+  display: block;
+  margin: 0 auto 0.25rem;
+  width: 100%;
+}
+
+.diploma-document__verification {
+  align-items: center;
+  border-top: 1px solid #e2d5b9;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  margin-top: 0.4rem;
+  padding-top: 0.55rem;
+  text-align: center;
+}
+
+.diploma-document__verification p {
+  color: #47576a;
+  font-size: 0.62rem;
+  line-height: 1.45;
+  margin: 0;
+  overflow-wrap: anywhere;
+  width: 50%;
+}
+
+.diploma-document__seal {
+  border-radius: 50%;
+  border: 2px solid #c29a50;
+  color: #143453;
+  flex: 0 0 74px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  height: 74px;
+  letter-spacing: 0.06em;
+  padding-top: 23px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.diploma-document__seal span {
+  color: #926a31;
+  display: block;
+  font-size: 0.58rem;
+}
+
+.diploma-document__status {
+  border-radius: 2rem;
+  bottom: -1.1rem;
+  font-size: 0.73rem;
+  font-weight: 700;
+  left: 50%;
+  margin: 0;
+  padding: 0.48rem 1.25rem;
+  position: absolute;
+  text-transform: uppercase;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.diploma-document__status--valid {
+  background: #d7efe0;
+  color: #17633c;
+}
+
+.diploma-document__status--invalid {
+  background: #f8dedc;
+  color: #9f2d2b;
+}
+
+.lookup-form {
+  margin-bottom: 2rem;
+  padding-bottom: 0.6rem;
+}
+
+.lookup-submit {
+  align-items: center;
+  display: flex;
+  padding-bottom: 1rem;
+}
+
+.lookup-submit .btn {
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.record-result {
+  align-items: flex-start;
+}
+
+.registry-panel p {
+  border-bottom: 1px solid #ece6da;
+  color: #263c52;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+  padding-bottom: 0.8rem;
+}
+
+.registry-panel p span {
+  color: #687788;
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+}
+
+.registry-panel .fingerprint {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.73rem;
+}
+
+.invalid-print-note {
+  color: #8e3a39;
+  display: block;
+  line-height: 1.4;
+  margin-top: 0.75rem;
+}
+
+.validation-result {
+  border: 0;
+  border-left: 4px solid currentColor;
+  margin-bottom: 2rem;
+}
+
+.validated-document {
+  margin: 0 auto;
+  max-width: 780px;
+  text-align: center;
+}
+
+.validated-document .btn {
+  margin-top: 0.6rem;
+}
+
+.proof-form {
+  padding: 1.75rem;
+}
+
+.app-footer {
+  border-top: 1px solid #e8e2d7;
+  color: #687788;
+  display: flex;
+  font-size: 0.84rem;
+  justify-content: space-between;
+  margin-top: 2rem;
+  padding: 1.25rem max(calc((100vw - 1140px) / 2), 1rem);
+}
+
+.app-footer p {
+  margin: 0;
+}
+
+.app-footer span {
+  border-left: 1px solid #ddd3bf;
+  margin-left: 0.7rem;
+  padding-left: 0.7rem;
+}
+
+@keyframes lift-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 991px) {
+  .app-navbar .navbar-collapse {
+    padding-top: 1rem;
+  }
+
+  .network-pill {
+    display: inline-block;
+    margin: 0.7rem 0.7rem 0.7rem 0;
+  }
+
+  .preview-column {
+    margin-top: 1.7rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .app-content {
+    padding-top: 1.6rem;
+  }
+
+  .diploma-document__inner {
+    min-height: 430px;
+    padding: 1.1rem;
+  }
+
+  .diploma-document__verification {
+    align-items: flex-start;
+  }
+
+  .app-footer {
+    display: block;
+  }
+
+  .app-footer p + p {
+    margin-top: 0.55rem;
+  }
+}
